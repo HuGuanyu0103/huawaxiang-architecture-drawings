@@ -1,0 +1,757 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="841mm" height="594mm" viewBox="0 0 841 594" font-family="Noto Sans CJK SC"><defs><pattern id="hatch" width="2.1" height="2.1" patternUnits="userSpaceOnUse" patternTransform="rotate(37)"><path d="M0,0 V2.1" stroke="#42665b" stroke-width=".52"/></pattern></defs>
+<rect x="0" y="0" width="841" height="594" fill="#ffffff" stroke="none" stroke-width="0.3"/>
+<g inkscape:groupmode="layer" inkscape:label="标题">
+<rect x="24" y="18" width="10" height="2.2" fill="#b4472a" stroke="none" stroke-width="0.3"/>
+<text x="40" y="21" text-anchor="start" font-weight="700" fill="#183935" font-size="5.2" font-family="Noto Sans CJK SC" transform="rotate(0 40 21)">南京  /  火瓦巷历史街区更新设计</text>
+<text x="24" y="55" text-anchor="start" font-weight="700" fill="#183935" font-size="19" font-family="Noto Serif CJK SC" transform="rotate(0 24 55)">街角展窗与社区长厅</text>
+<text x="25" y="70" text-anchor="start" font-weight="700" fill="#206f63" font-size="5.2" font-family="DejaVu Sans" transform="rotate(0 25 70)">DESIGN STUDY    /    STREET WINDOW &amp; HALL</text>
+<text x="436" y="44" text-anchor="start" font-weight="400" fill="#486961" font-size="6.3" font-family="Noto Sans CJK SC" transform="rotate(0 436 44)">25 号把短展放到街边，把排队、助餐与共读留在室内。闭馆后，</text>
+<text x="436" y="56" text-anchor="start" font-weight="400" fill="#486961" font-size="6.3" font-family="Noto Sans CJK SC" transform="rotate(0 436 56)">路人仍能在街上读图。屋顶游线与连桥留待结构和运营核查。</text>
+<text x="817" y="64" text-anchor="end" font-weight="700" fill="#b4472a" font-size="52" font-family="DejaVu Sans" transform="rotate(0 817 64)">04</text>
+<path d="M24,80 L817,80" stroke="#183935" stroke-width="0.85" stroke-dasharray="none" fill="none"/>
+</g>
+<text x="24" y="98" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.4" font-family="Noto Sans CJK SC" transform="rotate(0 24 98)">A</text>
+<text x="39" y="98" text-anchor="start" font-weight="700" fill="#183935" font-size="7.1" font-family="Noto Sans CJK SC" transform="rotate(0 39 98)">25 号首层功能试排</text>
+<text x="454" y="98" text-anchor="end" font-weight="400" fill="#486961" font-size="4.7" font-family="Noto Sans CJK SC" transform="rotate(0 454 98)">1 ∶ 150    /    沿用模型组号</text>
+<g inkscape:groupmode="layer" inkscape:label="25号首层与投影间距">
+<g transform="translate(26 111) scale(0.4158908045977012) translate(-88 -229)">
+<path xmlns="http://www.w3.org/2000/svg" d="M155.52,271.56 L308.64,308.68 L768.00,443.24 L1002.32,501.24 L1051.04,529.08 L1069.60,552.28 L1081.20,589.40 L1074.24,633.48 L1051.04,665.96 L993.04,721.64 L914.16,788.92 L821.36,860.84 L649.68,740.20 L600.96,719.32 L95.20,552.28 L155.52,271.56 Z" fill="#faf8f1" stroke="#bc4b30" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M958.33,515.27 L946.83,528.48 L919.22,503.37 L958.33,515.27 Z" fill="#f4ddcd" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M792.59,823.80 L783.04,833.91 L729.66,796.41 L744.47,779.39 L792.59,823.80 Z" fill="#efbc9f" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M914.51,508.55 L904.44,499.38 L872.87,534.49 L837.27,503.46 L854.50,483.67 L919.22,503.37 L914.51,508.55 Z" fill="#f4ddcd" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M904.44,499.38 L914.51,508.55 L919.22,503.37 L946.83,528.48 L911.95,568.56 L872.87,534.49 L904.44,499.38 Z" fill="#f4ddcd" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M826.55,685.04 L887.00,747.44 L855.27,779.20 L794.84,721.49 L826.55,685.04 Z" fill="#efbc9f" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M855.27,779.20 L802.02,832.50 L792.59,823.80 L744.47,779.39 L794.84,721.49 L855.27,779.20 Z" fill="#efbc9f" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M222.27,301.88 L195.29,403.33 L139.14,388.13 L161.46,286.11 L222.27,301.88 Z" fill="#d7e3dd" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M957.17,676.75 L887.00,747.44 L826.55,685.04 L887.55,614.94 L957.17,676.75 Z" fill="#efbc9f" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M966.16,524.56 L1036.78,587.43 L957.17,676.75 L887.55,614.94 L966.16,524.56 Z" fill="#efbc9f" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M382.90,345.72 L354.58,447.85 L195.29,403.33 L222.27,301.88 L382.90,345.72 Z" fill="#d7e3dd" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M872.87,534.49 L911.95,568.56 L726.82,781.30 L652.13,716.19 L837.27,503.46 L872.87,534.49 Z" fill="#f4ddcd" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M745.62,475.01 L720.24,552.96 L390.12,445.37 L415.51,367.42 L745.62,475.01 Z" fill="#f4eddc" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M154.46,418.08 L651.17,581.56 L622.33,667.36 L607.91,711.46 L126.42,552.78 L112.00,547.98 L126.42,503.87 L154.46,418.08 Z" fill="#acd1c7" stroke="#19373c" stroke-width="1.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(262.24,364.36) rotate(16)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">01   服务与收纳</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(566.16,464.12) rotate(18)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">02   邻里课堂</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(385.2,566.2) rotate(18)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">03   社区长厅</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(779.5999999999999,635.8) rotate(-49)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">04   瓦作</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(897.92,672.92) rotate(-49)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">05   街窗</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M157.84,406.12 L202.00,238.00" fill="none" stroke="#bc4b30" stroke-width="1.7" stroke-dasharray="none" stroke-linejoin="round" />
+
+<circle xmlns="http://www.w3.org/2000/svg" cx="157.83999999999997" cy="406.12" r="5" fill="#bc4b30" stroke="none" stroke-width="1" />
+
+<circle cx="202" cy="238" r="14" fill="#ffffff" stroke="none" stroke-width="0.35"/>
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(202,245) rotate(0)" text-anchor="middle" fill="#bc4b30" font-size="30" font-weight="700">①</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M382.88,468.76 L488.00,278.00" fill="none" stroke="#bc4b30" stroke-width="1.7" stroke-dasharray="none" stroke-linejoin="round" />
+
+<circle xmlns="http://www.w3.org/2000/svg" cx="382.88" cy="468.76" r="5" fill="#bc4b30" stroke="none" stroke-width="1" />
+
+<circle cx="488" cy="278" r="14" fill="#ffffff" stroke="none" stroke-width="0.35"/>
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(488,285) rotate(0)" text-anchor="middle" fill="#bc4b30" font-size="30" font-weight="700">②</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M631.12,710.04 L438.00,809.00" fill="none" stroke="#bc4b30" stroke-width="1.7" stroke-dasharray="none" stroke-linejoin="round" />
+
+<circle xmlns="http://www.w3.org/2000/svg" cx="631.12" cy="710.04" r="5" fill="#bc4b30" stroke="none" stroke-width="1" />
+
+<circle cx="438" cy="809" r="14" fill="#ffffff" stroke="none" stroke-width="0.35"/>
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(438,816) rotate(0)" text-anchor="middle" fill="#bc4b30" font-size="30" font-weight="700">③</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M154.45,418.07 L160.97,394.03" fill="none" stroke="#bc4b30" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M375.20,490.73 L390.12,445.37" fill="none" stroke="#bc4b30" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M610.77,702.66 L652.14,716.19" fill="none" stroke="#bc4b30" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(725,350) rotate(17)" text-anchor="start" fill="#426563" font-size="21" font-weight="700">龙王庙前一侧</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(932,729) rotate(-44)" text-anchor="start" fill="#426563" font-size="21" font-weight="700">火瓦巷</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1005.00,309.00 L1013.00,274.00 L1021.00,309.00 L1013.00,301.00 Z" fill="#19373c" stroke="#19373c" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(1013,266) rotate(0)" text-anchor="middle" fill="#19373c" font-size="16" font-weight="700">N</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="88" y="841" width="80.14924341877979" height="5" rx="0" fill="#19373c" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="168.1492434187798" y="841" width="80.14924341877979" height="5" rx="0" fill="#ffffff" stroke="#19373c" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(88,831) rotate(0)" text-anchor="start" fill="#19373c" font-size="16" font-weight="400">0</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(248.29848683755958,831) rotate(0)" text-anchor="middle" fill="#19373c" font-size="16" font-weight="700">10 m</text>
+
+</g>
+</g>
+<text x="483" y="98" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.4" font-family="Noto Sans CJK SC" transform="rotate(0 483 98)">B</text>
+<text x="498" y="98" text-anchor="start" font-weight="700" fill="#183935" font-size="7.1" font-family="Noto Sans CJK SC" transform="rotate(0 498 98)">03 组长厅的三种布置</text>
+<text x="817" y="98" text-anchor="end" font-weight="400" fill="#486961" font-size="4.7" font-family="Noto Sans CJK SC" transform="rotate(0 817 98)">局部示意  /  不按比例</text>
+<g inkscape:groupmode="layer" inkscape:label="分时布置">
+<g transform="translate(483 119) scale(0.254) translate(-68 -283)">
+<rect xmlns="http://www.w3.org/2000/svg" x="68" y="283" width="780" height="206" rx="0" fill="#faf9f4" stroke="#19373c" stroke-width="5" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="78" y="292" width="760" height="45" rx="0" fill="#e2efec" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="632" y="279" width="77" height="14" rx="0" fill="#e2efec" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M598.00,286.00 L639.00,286.00" fill="none" stroke="#426563" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M706.00,286.00 L746.00,286.00" fill="none" stroke="#426563" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(350,321) rotate(0)" text-anchor="middle" fill="#426563" font-size="19" font-weight="700">连续通行带</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="80" y="348" width="95" height="128" rx="0" fill="#f4eddc" stroke="#426563" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(127,402) rotate(0)" text-anchor="middle" fill="#19373c" font-size="17" font-weight="700">储藏</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(127,430) rotate(0)" text-anchor="middle" fill="#19373c" font-size="17" font-weight="700">备物</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="726" y="348" width="109" height="128" rx="0" fill="#e2efec" stroke="#426563" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(780,398) rotate(0)" text-anchor="middle" fill="#19373c" font-size="18" font-weight="700">免费</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(780,428) rotate(0)" text-anchor="middle" fill="#19373c" font-size="18" font-weight="700">座位</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="223" y="482" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="413" y="482" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="603" y="482" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="212" y="385" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="224" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="224" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="273" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="273" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="341" y="385" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="353" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="353" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="402" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="402" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="470" y="385" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="482" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="482" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="531" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="531" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="599" y="385" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="611" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="611" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="660" y="365" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="660" y="441" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+</g>
+<text x="699" y="125" text-anchor="start" font-weight="700" fill="#b4472a" font-size="6.3" font-family="Noto Sans CJK SC" transform="rotate(0 699 125)">11:00</text>
+<text x="728" y="125" text-anchor="start" font-weight="700" fill="#183935" font-size="6.1" font-family="Noto Sans CJK SC" transform="rotate(0 728 125)">社区助餐</text>
+<text x="699" y="140.0" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 140.0)">备物端取餐、回收。</text>
+<text x="699" y="149.5" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 149.5)">分桌就坐，先试行配送。</text>
+<text x="699" y="159.0" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 159.0)">清洁后撤桌换场。</text>
+<path d="M483,188 L817,188" stroke="#abc1b9" stroke-width="0.42" stroke-dasharray="none" fill="none"/>
+<g transform="translate(483 205) scale(0.254) translate(-68 -541)">
+<rect xmlns="http://www.w3.org/2000/svg" x="68" y="541" width="780" height="206" rx="0" fill="#faf9f4" stroke="#19373c" stroke-width="5" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="78" y="550" width="760" height="45" rx="0" fill="#e2efec" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="632" y="537" width="77" height="14" rx="0" fill="#e2efec" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M598.00,544.00 L639.00,544.00" fill="none" stroke="#426563" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M706.00,544.00 L746.00,544.00" fill="none" stroke="#426563" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(350,579) rotate(0)" text-anchor="middle" fill="#426563" font-size="19" font-weight="700">连续通行带</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="80" y="606" width="95" height="128" rx="0" fill="#f4eddc" stroke="#426563" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(127,660) rotate(0)" text-anchor="middle" fill="#19373c" font-size="17" font-weight="700">储藏</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(127,688) rotate(0)" text-anchor="middle" fill="#19373c" font-size="17" font-weight="700">备物</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="726" y="606" width="109" height="128" rx="0" fill="#e2efec" stroke="#426563" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(780,656) rotate(0)" text-anchor="middle" fill="#19373c" font-size="18" font-weight="700">免费</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(780,686) rotate(0)" text-anchor="middle" fill="#19373c" font-size="18" font-weight="700">座位</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="223" y="740" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="413" y="740" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="603" y="740" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="214" y="643" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="226" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="226" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="275" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="275" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="302" y="643" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="314" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="314" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="363" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="363" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="390" y="643" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="402" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="402" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="451" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="451" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="478" y="643" width="88" height="50" rx="2" fill="#f4ddcd" stroke="102" stroke-width="1.6" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="490" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="490" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="539" y="623" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="539" y="699" width="14" height="14" rx="4" fill="#ffffff" stroke="#19373c" stroke-width="1.4" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="628" y="626" width="63" height="89" rx="0" fill="#f4eddc" stroke="#977039" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(659,676) rotate(0)" text-anchor="middle" fill="#977039" font-size="17" font-weight="700">读图</text>
+
+</g>
+<text x="699" y="211" text-anchor="start" font-weight="700" fill="#b4472a" font-size="6.3" font-family="Noto Sans CJK SC" transform="rotate(0 699 211)">15:00</text>
+<text x="728" y="211" text-anchor="start" font-weight="700" fill="#183935" font-size="6.1" font-family="Noto Sans CJK SC" transform="rotate(0 728 211)">南唐词共读</text>
+<text x="699" y="226.0" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 226.0)">拼桌展开古今城图，</text>
+<text x="699" y="235.5" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 235.5)">辨认火瓦巷的大致方位，</text>
+<text x="699" y="245.0" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 245.0)">再读词中的雨声与院落。</text>
+<path d="M483,274 L817,274" stroke="#abc1b9" stroke-width="0.42" stroke-dasharray="none" fill="none"/>
+<g transform="translate(483 291) scale(0.254) translate(-68 -799)">
+<rect xmlns="http://www.w3.org/2000/svg" x="68" y="799" width="780" height="206" rx="0" fill="#faf9f4" stroke="#19373c" stroke-width="5" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="78" y="808" width="760" height="45" rx="0" fill="#e2efec" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="632" y="795" width="77" height="14" rx="0" fill="#e2efec" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M598.00,802.00 L639.00,802.00" fill="none" stroke="#426563" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M706.00,802.00 L746.00,802.00" fill="none" stroke="#426563" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(350,837) rotate(0)" text-anchor="middle" fill="#426563" font-size="19" font-weight="700">连续通行带</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="80" y="864" width="95" height="128" rx="0" fill="#f4eddc" stroke="#426563" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(127,918) rotate(0)" text-anchor="middle" fill="#19373c" font-size="17" font-weight="700">储藏</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(127,946) rotate(0)" text-anchor="middle" fill="#19373c" font-size="17" font-weight="700">备物</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="726" y="864" width="109" height="128" rx="0" fill="#e2efec" stroke="#426563" stroke-width="1" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(780,914) rotate(0)" text-anchor="middle" fill="#19373c" font-size="18" font-weight="700">免费</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(780,944) rotate(0)" text-anchor="middle" fill="#19373c" font-size="18" font-weight="700">座位</text>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="223" y="998" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="413" y="998" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="603" y="998" width="112" height="10" rx="0" fill="#ffffff" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="221" y="934" width="88" height="50" rx="2" fill="#f4ddcd" stroke="135" stroke-width="1.6" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M221.00,955.00 L309.00,955.00" fill="none" stroke="#bc4b30" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="329" y="934" width="88" height="50" rx="2" fill="#f4ddcd" stroke="135" stroke-width="1.6" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M329.00,955.00 L417.00,955.00" fill="none" stroke="#bc4b30" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="498" y="934" width="88" height="50" rx="2" fill="#f4ddcd" stroke="135" stroke-width="1.6" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M498.00,955.00 L586.00,955.00" fill="none" stroke="#bc4b30" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="606" y="934" width="88" height="50" rx="2" fill="#f4ddcd" stroke="135" stroke-width="1.6" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M606.00,955.00 L694.00,955.00" fill="none" stroke="#bc4b30" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M305.00,883.00 L367.00,883.00" fill="none" stroke="#426563" stroke-width="6" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M516.00,883.00 L578.00,883.00" fill="none" stroke="#426563" stroke-width="6" stroke-dasharray="none" stroke-linejoin="round" />
+
+<circle xmlns="http://www.w3.org/2000/svg" cx="242" cy="907" r="7" fill="#426563" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M230.00,907.00 L254.00,907.00" fill="none" stroke="#426563" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<circle xmlns="http://www.w3.org/2000/svg" cx="388" cy="907" r="7" fill="#426563" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M376.00,907.00 L400.00,907.00" fill="none" stroke="#426563" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<circle xmlns="http://www.w3.org/2000/svg" cx="561" cy="907" r="7" fill="#426563" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M549.00,907.00 L573.00,907.00" fill="none" stroke="#426563" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+</g>
+<text x="699" y="297" text-anchor="start" font-weight="700" fill="#b4472a" font-size="6.3" font-family="Noto Sans CJK SC" transform="rotate(0 699 297)">周末</text>
+<text x="728" y="297" text-anchor="start" font-weight="700" fill="#183935" font-size="6.1" font-family="Noto Sans CJK SC" transform="rotate(0 728 297)">街巷档案小展</text>
+<text x="699" y="312.0" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 312.0)">分桌陈列史料复制件，</text>
+<text x="699" y="321.5" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 321.5)">分别讲述革命活动和救济。</text>
+<text x="699" y="331.0" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 699 331.0)">保留出处与事发地点。</text>
+</g>
+<text x="483" y="363" text-anchor="start" font-weight="400" fill="#486961" font-size="4.8" font-family="Noto Sans CJK SC" transform="rotate(0 483 363)">门前通行带、免费座位和储藏位置保持不变。门窗与时段为设计假设，座位数不作容量核定。</text>
+<text x="24" y="388" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.7" font-family="Noto Sans CJK SC" transform="rotate(0 24 388)">①  01 / 03     约 1.55 m</text>
+<text x="24" y="400" text-anchor="start" font-weight="400" fill="#183935" font-size="4.95" font-family="Noto Sans CJK SC" transform="rotate(0 24 400)">柜架退入室内，留出间隙。</text>
+<text x="170" y="388" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.7" font-family="Noto Sans CJK SC" transform="rotate(0 170 388)">②  02 / 03     约 2.98 m</text>
+<text x="170" y="400" text-anchor="start" font-weight="400" fill="#183935" font-size="4.95" font-family="Noto Sans CJK SC" transform="rotate(0 170 400)">门扇、排队和座位均收入室内。</text>
+<text x="316" y="388" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.7" font-family="Noto Sans CJK SC" transform="rotate(0 316 388)">③  03 / 04     约 2.72 m</text>
+<text x="316" y="400" text-anchor="start" font-weight="400" fill="#183935" font-size="4.95" font-family="Noto Sans CJK SC" transform="rotate(0 316 400)">先核转角高差、檐口和管线。</text>
+<text x="483" y="389" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.7" font-family="Noto Sans CJK SC" transform="rotate(0 483 389)">04 组与 05 组之间若无法开门</text>
+<text x="483" y="401" text-anchor="start" font-weight="400" fill="#183935" font-size="5.1" font-family="Noto Sans CJK SC" transform="rotate(0 483 401)">05 组独立完成临街短展，手作活动移至 03 组长厅，保留原有墙体。</text>
+<path d="M24,413 L817,413" stroke="#183935" stroke-width="0.6" stroke-dasharray="none" fill="none"/>
+<text x="24" y="431" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.4" font-family="Noto Sans CJK SC" transform="rotate(0 24 431)">C</text>
+<text x="39" y="431" text-anchor="start" font-weight="700" fill="#183935" font-size="7.1" font-family="Noto Sans CJK SC" transform="rotate(0 39 431)">05 组临街剖面与街窗展开</text>
+<text x="454" y="431" text-anchor="end" font-weight="400" fill="#486961" font-size="4.7" font-family="Noto Sans CJK SC" transform="rotate(0 454 431)">构造意向  /  不按比例</text>
+<g inkscape:groupmode="layer" inkscape:label="展窗剖面与立面">
+<g transform="translate(25 437) scale(0.189) translate(-65 -270)">
+<rect xmlns="http://www.w3.org/2000/svg" x="65" y="796" width="850" height="24" rx="0" fill="#e2efec" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M65.00,795.00 L915.00,795.00" fill="none" stroke="#19373c" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M68.00,819.00 L86.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M91.00,819.00 L109.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M114.00,819.00 L132.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M137.00,819.00 L155.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M160.00,819.00 L178.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M183.00,819.00 L201.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M206.00,819.00 L224.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M229.00,819.00 L247.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M252.00,819.00 L270.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M275.00,819.00 L293.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M298.00,819.00 L316.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M321.00,819.00 L339.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M344.00,819.00 L362.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M367.00,819.00 L385.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M390.00,819.00 L408.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M413.00,819.00 L431.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M436.00,819.00 L454.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M459.00,819.00 L477.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M482.00,819.00 L500.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M505.00,819.00 L523.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M528.00,819.00 L546.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M551.00,819.00 L569.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M574.00,819.00 L592.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M597.00,819.00 L615.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M620.00,819.00 L638.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M643.00,819.00 L661.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M666.00,819.00 L684.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M689.00,819.00 L707.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M712.00,819.00 L730.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M735.00,819.00 L753.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M758.00,819.00 L776.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M781.00,819.00 L799.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M804.00,819.00 L822.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M827.00,819.00 L845.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M850.00,819.00 L868.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M873.00,819.00 L891.00,799.00" fill="none" stroke="#69807c" stroke-width="0.8" stroke-dasharray="none" stroke-linejoin="round" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="83" y="417" width="408" height="23" rx="0" fill="#e2efec" stroke="#19373c" stroke-width="2" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="102" y="440" width="17" height="355" rx="0" fill="#19373c" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="447" y="440" width="19" height="355" rx="0" fill="#19373c" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="480" y="446" width="6" height="349" rx="0" fill="#ffffff" stroke="#426563" stroke-width="2" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M461.00,425.00 L492.00,410.00 L706.00,443.00 L703.00,455.00 L488.00,425.00 L465.00,440.00 Z" fill="#bc4b30" stroke="#bc4b30" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M684.00,460.00 L684.00,474.00 L726.00,474.00 L726.00,450.00" fill="none" stroke="#19373c" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M710.00,463.00 L710.00,488.00 L507.00,506.00 L507.00,793.00 L544.00,793.00" fill="none" stroke="#426563" stroke-width="4" stroke-dasharray="8 4" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M536.00,361.00 L513.00,403.08" fill="none" stroke="#69807c" stroke-width="1.4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M568.00,361.00 L545.00,407.24" fill="none" stroke="#69807c" stroke-width="1.4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M600.00,361.00 L577.00,411.40" fill="none" stroke="#69807c" stroke-width="1.4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M632.00,361.00 L609.00,415.56" fill="none" stroke="#69807c" stroke-width="1.4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M664.00,361.00 L641.00,419.72" fill="none" stroke="#69807c" stroke-width="1.4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M110.00,520.00 L425.00,520.00" fill="none" stroke="#b9cac5" stroke-width="1" stroke-dasharray="5 6" stroke-linejoin="round" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="234" y="600" width="192" height="12" rx="0" fill="#19373c" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="238" y="612" width="11" height="183" rx="0" fill="#19373c" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="410" y="612" width="11" height="183" rx="0" fill="#19373c" stroke="none" stroke-width="1" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M248.00,600.00 L299.00,525.00 L382.00,525.00 L410.00,600.00" fill="none" stroke="#19373c" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M273.00,591.00 L285.00,548.00 L298.00,548.00 L290.00,591.00 Z" fill="#f4ddcd" stroke="#bc4b30" stroke-width="1.5" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M303.00,591.00 L315.00,548.00 L328.00,548.00 L320.00,591.00 Z" fill="#f4ddcd" stroke="#bc4b30" stroke-width="1.5" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M333.00,591.00 L345.00,548.00 L358.00,548.00 L350.00,591.00 Z" fill="#f4ddcd" stroke="#bc4b30" stroke-width="1.5" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M363.00,591.00 L375.00,548.00 L388.00,548.00 L380.00,591.00 Z" fill="#f4ddcd" stroke="#bc4b30" stroke-width="1.5" stroke-dasharray="none" stroke-linejoin="round" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="565" y="703" width="100" height="13" rx="0" fill="#426563" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="571" y="716" width="9" height="79" rx="0" fill="#426563" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="647" y="716" width="9" height="79" rx="0" fill="#426563" stroke="none" stroke-width="1" />
+
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(175,794) scale(1.43)">
+<circle cx="0" cy="-167" r="12" fill="#69807c" stroke="none" stroke-width="1" />
+<path d="M-13.00,-145.00 L5.00,-151.00 L14.00,-139.00 L9.00,-91.00 L-10.00,-90.00 L-15.00,-127.00 Z" fill="#69807c" stroke="#69807c" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" />
+<path d="M-5.00,-91.00 L-9.00,-47.00 L-16.00,-3.00 L-5.00,-3.00" fill="none" stroke="#69807c" stroke-width="7" stroke-dasharray="none" stroke-linejoin="round" />
+<path d="M6.00,-93.00 L9.00,-56.00 L18.00,-3.00 L30.00,-3.00" fill="none" stroke="#69807c" stroke-width="7" stroke-dasharray="none" stroke-linejoin="round" />
+<path d="M-8.00,-133.00 L9.00,-110.00 L25.00,-120.00" fill="none" stroke="#69807c" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round" />
+</g>
+
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(823,794) scale(1.52)">
+<circle cx="0" cy="-167" r="12" fill="#19373c" stroke="none" stroke-width="1" />
+<path d="M-13.00,-145.00 L5.00,-151.00 L14.00,-139.00 L9.00,-91.00 L-10.00,-90.00 L-15.00,-127.00 Z" fill="#19373c" stroke="#19373c" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" />
+<path d="M-5.00,-91.00 L-9.00,-47.00 L-16.00,-3.00 L-5.00,-3.00" fill="none" stroke="#19373c" stroke-width="7" stroke-dasharray="none" stroke-linejoin="round" />
+<path d="M6.00,-93.00 L9.00,-56.00 L18.00,-3.00 L30.00,-3.00" fill="none" stroke="#19373c" stroke-width="7" stroke-dasharray="none" stroke-linejoin="round" />
+<path d="M-8.00,-133.00 L9.00,-110.00 L25.00,-120.00" fill="none" stroke="#19373c" stroke-width="5" stroke-dasharray="none" stroke-linejoin="round" />
+</g>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(124,357) rotate(0)" text-anchor="start" fill="#bc4b30" font-size="19" font-weight="700">室内瓦样架</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M251.00,352.00 L321.00,352.00 L321.00,542.00" fill="none" stroke="#bc4b30" stroke-width="1.3" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(617,336) rotate(0)" text-anchor="start" fill="#bc4b30" font-size="19" font-weight="700">檐沟向侧端排水</text>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M788.00,332.00 L811.00,332.00 L811.00,465.00 L730.00,465.00" fill="none" stroke="#bc4b30" stroke-width="1.4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(552,551) rotate(0)" text-anchor="start" fill="#426563" font-size="17" font-weight="400">落管设在端部</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(552,581) rotate(0)" text-anchor="start" fill="#426563" font-size="17" font-weight="400">虚线示意排水方向</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(576,678) rotate(0)" text-anchor="start" fill="#426563" font-size="18" font-weight="400">候坐</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(287,865) rotate(0)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">室内可换展带</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(605,865) rotate(0)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">檐下停留</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(832,865) rotate(0)" text-anchor="middle" fill="#19373c" font-size="21" font-weight="700">连续步行</text>
+
+</g>
+<g transform="translate(230 437) scale(0.189) translate(-993 -270)">
+<rect xmlns="http://www.w3.org/2000/svg" x="995" y="402" width="536" height="364" rx="0" fill="#ffffff" stroke="#19373c" stroke-width="3" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="987" y="382" width="552" height="18" rx="0" fill="#bc4b30" stroke="none" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1007" y="419" width="158" height="112" rx="0" fill="#e2efec" stroke="#19373c" stroke-width="2" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1014 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1043 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1072 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1101 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1130 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1014 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1043 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1072 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1101 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1130 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1014 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1043 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1072 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1101 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1130 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1014 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1043 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1072 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1101 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1130 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1168" y="419" width="158" height="112" rx="0" fill="#e2efec" stroke="#19373c" stroke-width="2" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1175 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1204 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1233 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1262 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1291 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1175 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1204 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1233 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1262 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1291 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1175 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1204 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1233 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1262 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1291 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1175 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1204 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1233 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1262 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1291 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1348" y="419" width="158" height="112" rx="0" fill="#e2efec" stroke="#19373c" stroke-width="2" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1355 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1384 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1413 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1442 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1471 425 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1355 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1384 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1413 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1442 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1471 451 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1355 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1384 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1413 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1442 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1471 477 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1355 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1384 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1413 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1442 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1471 503 q12 21 24 0" stroke="#426563" stroke-width="3.5" fill="none" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1007" y="551" width="158" height="214" rx="0" fill="#ffffff" stroke="#426563" stroke-width="2" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1007" y="654" width="158" height="111" rx="0" fill="#e2efec" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1017" y="670" width="41" height="68" rx="0" fill="#ffffff" stroke="#69807c" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1066" y="670" width="41" height="68" rx="0" fill="#ffffff" stroke="#69807c" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1115" y="670" width="41" height="68" rx="0" fill="#ffffff" stroke="#69807c" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1348" y="551" width="158" height="214" rx="0" fill="#ffffff" stroke="#426563" stroke-width="2" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1348" y="654" width="158" height="111" rx="0" fill="#e2efec" stroke="#426563" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1358" y="670" width="41" height="68" rx="0" fill="#ffffff" stroke="#69807c" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1407" y="670" width="41" height="68" rx="0" fill="#ffffff" stroke="#69807c" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1456" y="670" width="41" height="68" rx="0" fill="#ffffff" stroke="#69807c" stroke-width="1" />
+
+<rect xmlns="http://www.w3.org/2000/svg" x="1187" y="551" width="142" height="214" rx="0" fill="none" stroke="#19373c" stroke-width="3" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1258.00,551.00 L1258.00,765.00" fill="none" stroke="#19373c" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1247.00,669.00 L1247.00,704.00" fill="none" stroke="#bc4b30" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M1268.00,669.00 L1268.00,704.00" fill="none" stroke="#bc4b30" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" />
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(995,340) rotate(0)" text-anchor="start" fill="#426563" font-size="20" font-weight="400">透光上屏</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(1160,340) rotate(0)" text-anchor="start" fill="#426563" font-size="18" font-weight="400">可拆单元与既有窗框分开</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(1082,815) rotate(0)" text-anchor="middle" fill="#19373c" font-size="19" font-weight="700">瓦样</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(1258,815) rotate(0)" text-anchor="middle" fill="#19373c" font-size="19" font-weight="700">出入</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(1424,815) rotate(0)" text-anchor="middle" fill="#19373c" font-size="19" font-weight="700">街史</text>
+
+<text xmlns="http://www.w3.org/2000/svg" transform="translate(994,867) rotate(0)" text-anchor="start" fill="#426563" font-size="19" font-weight="400">上屏试用轻质曲面片，实瓦仅在低位展示。</text>
+
+</g>
+</g>
+<text x="483" y="431" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.4" font-family="Noto Sans CJK SC" transform="rotate(0 483 431)">D</text>
+<text x="498" y="431" text-anchor="start" font-weight="700" fill="#183935" font-size="7.1" font-family="Noto Sans CJK SC" transform="rotate(0 498 431)">同一开间的两种做法</text>
+<rect x="483" y="448" width="80" height="41" fill="#f3f5f0" stroke="#183935" stroke-width="0.7"/>
+<rect x="485" y="450" width="24" height="12" fill="#d0e4da" stroke="#183935" stroke-width="0.35"/>
+<rect x="485" y="464" width="24" height="23" fill="#ffffff" stroke="#183935" stroke-width="0.35"/>
+<rect x="485" y="479" width="24" height="8" fill="#f3e5c9" stroke="#486961" stroke-width="0.4"/>
+<path d="M489,485 L491,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M495,485 L497,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M501,485 L503,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<rect x="511" y="450" width="24" height="12" fill="#d0e4da" stroke="#183935" stroke-width="0.35"/>
+<rect x="511" y="464" width="24" height="23" fill="#ffffff" stroke="#183935" stroke-width="0.35"/>
+<path d="M523,464 L523,487" stroke="#486961" stroke-width="0.45" stroke-dasharray="none" fill="none"/>
+<rect x="537" y="450" width="24" height="12" fill="#d0e4da" stroke="#183935" stroke-width="0.35"/>
+<rect x="537" y="464" width="24" height="23" fill="#ffffff" stroke="#183935" stroke-width="0.35"/>
+<rect x="537" y="479" width="24" height="8" fill="#f3e5c9" stroke="#486961" stroke-width="0.4"/>
+<path d="M541,485 L543,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M547,485 L549,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M553,485 L555,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M482,448 L564,448" stroke="#b4472a" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="570" y="455" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.5" font-family="Noto Sans CJK SC" transform="rotate(0 570 455)">甲  /  上部通透</text>
+<text x="570" y="468" text-anchor="start" font-weight="400" fill="#183935" font-size="4.85" font-family="Noto Sans CJK SC" transform="rotate(0 570 468)">低位放置有托座的实瓦，</text>
+<text x="570" y="477" text-anchor="start" font-weight="400" fill="#183935" font-size="4.85" font-family="Noto Sans CJK SC" transform="rotate(0 570 477)">保留坐姿看街的视线。</text>
+<rect x="656" y="448" width="80" height="41" fill="#f3f5f0" stroke="#183935" stroke-width="0.7"/>
+<rect x="658" y="450" width="24" height="12" fill="#d0e4da" stroke="#183935" stroke-width="0.35"/>
+<rect x="658" y="464" width="24" height="23" fill="#ffffff" stroke="#183935" stroke-width="0.35"/>
+<rect x="658" y="479" width="24" height="8" fill="#f3e5c9" stroke="#486961" stroke-width="0.4"/>
+<path d="M662,485 L664,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M668,485 L670,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M674,485 L676,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M660.0,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M660.0,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M665.4,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M665.4,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M670.8,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M670.8,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M676.2,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M676.2,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<rect x="684" y="450" width="24" height="12" fill="#d0e4da" stroke="#183935" stroke-width="0.35"/>
+<rect x="684" y="464" width="24" height="23" fill="#ffffff" stroke="#183935" stroke-width="0.35"/>
+<path d="M696,464 L696,487" stroke="#486961" stroke-width="0.45" stroke-dasharray="none" fill="none"/>
+<path d="M686.0,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M686.0,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M691.4,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M691.4,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M696.8,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M696.8,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M702.2,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M702.2,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<rect x="710" y="450" width="24" height="12" fill="#d0e4da" stroke="#183935" stroke-width="0.35"/>
+<rect x="710" y="464" width="24" height="23" fill="#ffffff" stroke="#183935" stroke-width="0.35"/>
+<rect x="710" y="479" width="24" height="8" fill="#f3e5c9" stroke="#486961" stroke-width="0.4"/>
+<path d="M714,485 L716,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M720,485 L722,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M726,485 L728,481" stroke="#b4472a" stroke-width="0.65" stroke-dasharray="none" fill="none"/>
+<path d="M712.0,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M712.0,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M717.4,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M717.4,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M722.8,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M722.8,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M728.2,452 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M728.2,457 q2,4 4,0" fill="none" stroke="#206f63" stroke-width=".65"/>
+<path d="M655,448 L737,448" stroke="#b4472a" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="743" y="455" text-anchor="start" font-weight="700" fill="#b4472a" font-size="5.5" font-family="Noto Sans CJK SC" transform="rotate(0 743 455)">乙  /  加轻质弧片</text>
+<text x="743" y="468" text-anchor="start" font-weight="400" fill="#183935" font-size="4.85" font-family="Noto Sans CJK SC" transform="rotate(0 743 468)">上屏与原窗框分开安装，</text>
+<text x="743" y="477" text-anchor="start" font-weight="400" fill="#183935" font-size="4.85" font-family="Noto Sans CJK SC" transform="rotate(0 743 477)">比较遮阳、采光和检修。</text>
+<path d="M483,502 L817,502" stroke="#abc1b9" stroke-width="0.42" stroke-dasharray="none" fill="none"/>
+<text x="483" y="518" text-anchor="start" font-weight="400" fill="#183935" font-size="5.05" font-family="Noto Sans CJK SC" transform="rotate(0 483 518)">先在同一观察点比较两种做法。上屏若遮挡原窗或重要立面，采用甲。</text>
+<text x="483" y="529" text-anchor="start" font-weight="400" fill="#183935" font-size="5.05" font-family="Noto Sans CJK SC" transform="rotate(0 483 529)">雨水由檐沟引向侧端，落管避开门口与座位。原墙无法附着、独立支承又占道时，</text>
+<text x="483" y="540" text-anchor="start" font-weight="400" fill="#183935" font-size="5.05" font-family="Noto Sans CJK SC" transform="rotate(0 483 540)">取消外挑，入口退入室内。样段需复核结构、防坠、消防与无障碍条件。</text>
+<path d="M24,562 L817,562" stroke="#183935" stroke-width="0.6" stroke-dasharray="none" fill="none"/>
+<text x="24" y="576" text-anchor="start" font-weight="400" fill="#486961" font-size="4.45" font-family="Noto Sans CJK SC" transform="rotate(0 24 576)">图源  /  HWX-02 至 HWX-04（8e2d23c），重新编排并补充展窗比较。三处间距为 CAD 投影最短距离，实际通行净宽待测。</text>
+<text x="817" y="576" text-anchor="end" font-weight="700" fill="#206f63" font-size="4.45" font-family="Noto Sans CJK SC" transform="rotate(0 817 576)">HWX    /    A1     +     2026.12.17     /     设计研究稿   v01</text>
+</svg>
