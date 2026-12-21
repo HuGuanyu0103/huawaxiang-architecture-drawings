@@ -1,5 +1,7 @@
 # 火瓦巷 V7 可编辑技术图
 
+[**R11 论文需要补充的五张图**](R11-Figures.md) · [论文图表页码](https://github.com/HuGuanyu0103/huawaxiang-lrt-research/blob/handoff/r11/R11/Index.csv)
+
 按图面用途分为三包，共 16 张 SVG。图面以米为设计单位，导入软件后依各图比例尺校准。保留源文件副本后再拆组。原貌、构造和尺寸均属方案研究，实施前须据测绘及结构鉴定修订。
 
 ## A　V7 总图和建筑平面
