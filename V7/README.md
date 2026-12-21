@@ -1,5 +1,7 @@
 # 层坊叠巷 · 火瓦巷街区更新设计 V7
 
+[**可编辑技术图纸 · 16 张 SVG 与出图说明**](./technical/README.md) · [街区首层](./technical/P1.jpg) · [旧址首层](./technical/P3.jpg)
+
 [下载 SketchUp 模型](./Huawaxiang-V7.skp) · [全区轴测原图 4800 × 3200](./01-Axon-V7.jpg) · [总平俯视](./scenes/163.jpg) · [9 张 V7 场景与 5 张 V6 对照图](./V7-Scenes-and-V6-Comparisons.zip)
 
 **本次绘图以 V7 模型为准。** 打开模型默认显示场景 97。总平、屋顶平面、过街动线与鸟瞰应同步更新。现状图与设计图分开表达，北侧新增斑马线只画在方案图中。
@@ -32,6 +34,6 @@
 ## 上一版参考资料
 
 - [V6 设计图册 · 14 页](./reference-V6/Huawaxiang-V6.pdf) 收录旧址、各院活动、夜间管理和案例来源。
-- [V6 可编辑 SVG · 总平、动线及五处剖面](./reference-V6/Plans-Sections-V6.zip) 可提取图层和剖面线稿。涉及本轮四处变化的轮廓、铺地、标注和嵌入图像，均需按 V7 更新。
+- [V6 可编辑 SVG · 总平、动线及五处剖面](./reference-V6/Plans-Sections-V6.zip) 可提取图层和剖面线稿。最新总平与动线见上方技术图纸 A 包。
 
 [文件校验值 SHA-256](./SHA256SUMS.txt) 覆盖模型、轴测、图板、场景原图、压缩包和参考资料。在本目录运行 `sha256sum -c SHA256SUMS.txt` 可核验下载文件。
